@@ -1,0 +1,52 @@
+{
+  "project": "Primary Care Referral Completion Lab",
+  "audience": "Adults with routine primary care referrals and facility teams",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    3
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Consenting adults (up to 30 planned)",
+            "percent": null
+          },
+          {
+            "label": "Referring clinic teams",
+            "percent": null
+          },
+          {
+            "label": "Receiving facility team",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two referring clinics and one receiving facility",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
